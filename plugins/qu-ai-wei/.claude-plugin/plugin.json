@@ -1,6 +1,6 @@
 {
   "name": "qu-ai-wei",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "去 AI 味：檢查文章邏輯、結構、句型和用詞，把 AI 寫的中文或英文文章改得自然，不增減事實。",
   "author": { "name": "dorisericchatgpt-Gemeni" },
   "repository": "https://github.com/dorisericchatgpt-Gemeni/qu-ai-wei",

@@ -1,6 +1,6 @@
 # 去 AI 味（qu-ai-wei）
 
-Claude 用的 plugin，把 AI 寫的中文或英文文章改得像人寫的。中文預設用台灣繁體中文，英文稿改完還是英文。
+Claude 用的 plugin，把 AI 寫的中文或英文文章改得像人寫的。中文預設用台灣繁體中文，英文稿改完還是英文。論文、摘要、審查意見回覆和研究計畫等學術文章另有補充規則。
 
 這個專案和同名的 [LifelongLazyLearner/qu-ai-wei](https://github.com/LifelongLazyLearner/qu-ai-wei) 無關。
 
@@ -27,13 +27,16 @@ Claude 用的 plugin，把 AI 寫的中文或英文文章改得像人寫的。�
 
 貼上文章，說「幫我去 AI 味」，英文稿也可以說「humanize this」。只想知道哪裡有問題，就說「只標問題」。也可以輸入 `/qu-ai-wei:rewrite` 直接指定。
 
-完整規則和改寫範例：[中文](plugins/qu-ai-wei/skills/rewrite/references/zh.md)、[英文](plugins/qu-ai-wei/skills/rewrite/references/en.md)。
+完整規則和改寫範例：[中文](plugins/qu-ai-wei/skills/rewrite/references/zh.md)、[英文](plugins/qu-ai-wei/skills/rewrite/references/en.md)、[學術文章補充](plugins/qu-ai-wei/skills/rewrite/references/academic.md)。
+
+改學術文章時，它不會代替你揭露 AI 的使用，請自行確認期刊或學校的規定。
 
 ## 測試狀況
 
 - 中文規則用少數 AI 文章試改過，由 AI 互評，再依評語修改。目前的 v3.2 沒有再測。
 - 英文規則的草稿用兩篇 AI 文章試改，GPT-6.3 Astra 和 Gemini 4 Neon 都評「不夠」。指出的主要問題已修進 v1，修完沒有再測。
-- 兩種語言都沒有做過真人盲測。
+- 學術規則的草稿用一篇英文、一篇中文的緒論加討論試改，GPT-6.3 Astra 和 Gemini 都評「夠日常使用」，但各列了四處必改。必改處已併入，定稿沒有再測。摘要、方法、文獻回顧、審查意見回覆和研究計畫都沒有測過。
+- 以上都沒有做過真人盲測。
 
 ## 參考過的專案
 
@@ -43,4 +46,4 @@ Claude 用的 plugin，把 AI 寫的中文或英文文章改得像人寫的。�
 - Apache-2.0：[LCY000/zh-tw-writing](https://github.com/LCY000/zh-tw-writing)
 - CC BY-SA 4.0（只參考想法，沒有使用它的文字）：[allenloves/de-ai-tone](https://github.com/allenloves/de-ai-tone)
 - 英文維基百科：[Wikipedia:Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing)
-- 研究：[Do LLMs write like humans?](https://arxiv.org/abs/2410.16107)、[Delving into LLM-assisted writing in biomedical publications through excess vocabulary](https://arxiv.org/abs/2406.07016)
+- 研究：[Do LLMs write like humans?](https://arxiv.org/abs/2410.16107)、[Delving into LLM-assisted writing in biomedical publications through excess vocabulary](https://arxiv.org/abs/2406.07016)、[Generalization Bias in Large Language Model Summarization of Scientific Research](https://arxiv.org/abs/2504.00025)
